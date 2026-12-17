@@ -20,7 +20,7 @@ public:
                 }
                 int start=0;
                 int cnt=0;
-               for(int k=0;k<n-1;k++){
+               for(int k=0;k<n;k++){
                     if(s[k]-'a'>=i && s[k]-'a'<=j){
                     if(k==f[s[k]-'a']){
                             start++;
